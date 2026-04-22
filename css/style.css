@@ -1,0 +1,25 @@
+.buttons {
+  display: flex;
+  gap: 30px;
+}
+
+.button1 {
+  width: 100px;
+  height: 30px;
+}
+
+.buttonPrintInput {
+  width: 100px;
+  height: 30px;
+  margin-top: 20px;
+}
+
+.buttonHowMany {
+  width: 190px;
+  height: 30px;
+}
+
+.printForSelected {
+  display: block;
+  margin-top: 10px;
+}

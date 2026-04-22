@@ -4,13 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
+
   <body>
     <h1>Liste mit sehr vielen namen</h1>
     <!--print button-->
     <div class="buttons">
-      <input type="button" class="button1" value="print button" />
+      <input type="button" class="button1" id="button1" value="print button" />
       <!--input button-->
       <div class="input">
         <form>
@@ -19,7 +20,12 @@
           <label for="lname">Last name:</label><br />
           <input type="text" id="lname" name="lname" />
         </form>
-        <input type="button" class="buttonPrintInput" value="print for input" />
+        <input
+          type="button"
+          class="buttonPrintInput"
+          id="buttonPrintInput"
+          value="print for input"
+        />
       </div>
       <!--select button -->
       <div class="selectName">
@@ -30,11 +36,21 @@
           <option value="fiat">Fiat</option>
           <option value="audi">Audi</option>
         </select>
+        <!--output for selected name-->
+        <input
+          type="button"
+          class="printForSelected"
+          value="output for selected"
+        />
       </div>
+
+      <!--how many names are there-->
+      <input
+        type="button"
+        class="buttonHowMany"
+        value="how many names are there"
+      />
     </div>
 
-    <script>
-        
-    </script>
   </body>
 </html>
