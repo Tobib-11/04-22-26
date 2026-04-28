@@ -23,3 +23,12 @@
   display: block;
   margin-top: 10px;
 }
+
+.outputfield{
+  display: flex;
+  gap: 30px;
+}
+.buttonClear{
+ height: 40px; 
+ margin-top: 17px;
+}
