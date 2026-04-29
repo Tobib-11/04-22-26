@@ -1,4 +1,4 @@
-let listNames = ["Tobias"];
+let listNames = [""];
 const output = document.getElementById("output");
 
 //test print
@@ -12,9 +12,9 @@ function printButton1() {
   output.innerHTML = "";
   for (let i = 0; i < listNames.length; i++) {
     output.innerHTML +=
-      listNames[i] + nameInputs
-      '<button onclick="deleteOutOfTable(' +
-      i  
+      listNames[i] +
+      '<button class="deleterButton" onclick="deleteOutOfTable(' +
+      i +
       ')">delete this </button>' +
       "<br>";
   }
@@ -32,10 +32,34 @@ function clearOutput() {
 }
 
 // input field for names
-
 function nameInputs() {
-  let eingabeFeld = document.getElementById("fname");
-  listNames.push(eingabeFeld.value);
+  let eingabeFeldf = document.getElementById("fname");
+  let eingabeFeldl = document.getElementById("lname");
+  listNames.push(eingabeFeldf.value + " " + eingabeFeldl.value);
+  if (eingabeFeldf.value.trim() === "" || eingabeFeldl.value.trim() === ""){
+    output.innerHTML += 'doesnt work without a proper name' + '<br>'
+    return;
+  }
   printButton1();
-  eingabeFeld.value = "";
+  eingabeFeldf.value = "";
+  eingabeFeldl.value = "";
+
+}
+
+//button for selected name
+function buttonForSelectedName() {
+  let select = document.getElementById("names");
+  select.innerHTML = "";
+
+  for (let i = 0; i < listNames.length; i++) {
+    let option = document.createElement("option");
+    option.value = listNames[i];
+    option.textContent = listNames[i];
+    select.appendChild(option);
+  }
+}
+
+//count button
+function countWords() {
+  output.innerHTML += "There are " + listNames.length + " names in your list";
 }

@@ -31,22 +31,19 @@
           class="buttonPrintInput"
           id="buttonPrintInput"
           value="print for input"
+          onclick="nameInputs()"
         />
       </div>
       <!--select button -->
       <div class="selectName">
-        <label for="names">Which car do you buy</label>
-        <select id="names" name="names">
-          <option value="volvo">Subaru</option>
-          <option value="saab">Saab</option>
-          <option value="fiat">Fiat</option>
-          <option value="audi">Audi</option>
-        </select>
+        <label for="names">What name would you like to select</label>
+        <select id="names" name="names"></select>
         <!--output for selected name-->
         <input
           type="button"
           class="printForSelected"
           value="output for selected"
+          onclick="buttonForSelectedName()"
         />
       </div>
 
@@ -55,12 +52,15 @@
         type="button"
         class="buttonHowMany"
         value="how many names are there"
+        onclick="countWords()"
       />
     </div>
     <br />
     <hr />
     <div class="outputfield">
+      <!--output field-->
       <h2>Here comes the output:</h2>
+      <!--button for clearing space-->
       <input
         type="button"
         class="buttonClear"
